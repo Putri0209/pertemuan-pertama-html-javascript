@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form HTML</title>
+    <style>
+      body {
+        background-color: aliceblue;
+        font-family: "Times New Roman", Times, serif;
+      }
+
+      label {
+        display: block;
+        font-weight: bold;
+        margin-bottom: 5px;
+        margin-top: 15px;
+      }
+      input[type="text"],
+      input[type="email"],
+      input[type="date"],
+      select {
+        width: 95%;
+        padding: 10px;
+        border: 1px solid black;
+        border-radius: 4px;
+      }
+      .tombol {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      button {
+        padding: 10px;
+        background-color: hotpink;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 16px;
+        margin-top: 10px;
+      }
+      button:hover {
+        background-color: red;
+      }
+      .title h1:first-child {
+        color: black;
+      }
+      h1 {
+        color: green;
+      }
+      .container {
+        width: 400px;
+        margin: 50px auto;
+        background-color: white;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 4px 10px pink;
+      }
+      .form-group {
+        margin-bottom: 10px;
+      }
+      .radio-group,  .checkbox-group {
+        display: flex;
+        gap: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="title">
+        <h1>Data Peserta</h1>
+      </div>
+      <form action="" method="post">
+        <div class="form-group">
+          <label for="">Nama Lengkap</label>
+          <input type="text" placeholder="Isi Nama Lengkap Anda" />
+        </div>
+        <div class="form-group">
+          <label for="">Email</label>
+          <input type="email" placeholder="ex: belajar@gmail.com" />
+        </div>
+        <div class="form-group">
+          <label for="">Tanggal Lahir</label>
+          <input type="date" />
+        </div>
+        <div class="form-group">
+          <label for="">Jenis Kelamin</label>
+          <div class="radio-group">
+            <input type="radio" name="jk" id="jenis_kelamin1" value="L" />
+            Laki-Laki
+            <input type="radio" name="jk" id="jenis_kelamin2" value="P" />
+            Perempuan
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="">Agama</label>
+          <select name="agama" id="agama">
+            <option value="">Pilih Agama</option>
+            <option value="">Islam</option>
+            <option value="">Kristen</option>
+            <option value="">Hindu</option>
+            <option value="">Budha</option>
+          </select>
+        </div>
+        <div class="form-group">
+            <label for="">Hobi</label>
+            <div class="checkbox-group">
+            <input type="checkbox" id="hobi" />Gambar
+            <input type="checkbox" id="hobi" />Membaca
+            <input type="checkbox" id="hobi" />Berenang
+          </div>
+        </div>
+        <div class="tombol">
+          <button>Simpan</button>
+        </div>
+      </form>
+    </div>
+  </body>
+</html>

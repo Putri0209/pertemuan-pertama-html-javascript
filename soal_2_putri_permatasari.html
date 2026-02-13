@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profil Sekolah</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: 'Times New Roman', Times, serif;
+      }
+      header {
+        background-color: orange;
+        color: white;
+        padding: 10px;
+        text-align: center;
+      }
+      nav {
+        background-color: antiquewhite;
+        padding: 8px;
+        text-align: center;
+      }
+      nav a {
+        color: black;
+        text-decoration: none;
+        margin: 0 10px;
+      }
+      main{
+        min-height: 80vh;
+      }
+      section h3 {
+        color: orange;
+        text-align: center;
+      }
+      section {
+        flex: 1;
+        padding: 20px;
+        text-align: center;
+      }
+      section p{
+        color: #848484;
+      }
+      .container {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        text-align: center;
+      }
+      .box {
+        border: 1px solid #ddd;
+        border-radius: 10px;
+        width: 300px;
+        background-color: #fffdfd;
+      }
+      footer {
+        background-color: orange;
+        color: white;
+        text-align: center;
+        padding: 5px;
+      }
+      button{
+        border: 1px solid orange;
+        background-color: #fffdfd;
+        color: orange;
+        margin: 10px;
+        border-radius: 5px;
+        width: 50px;
+        height: 25px;
+      }
+      small{
+        color: grey;
+      }
+      @media (max-width: 600px) {
+        .container {
+          flex-direction: column;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Website Profil Sekolah</h1>
+    </header>
+    <nav>
+      <a href="">Profil</a>
+      <a href="">Siswa</a>
+      <a href="">Kontak</a>
+    </nav>
+    <main>
+      <section>
+        <h3>Profil Sekolah</h3>
+        <p>
+          Sekolah kami adalah lembaga pendidikan yang berkomitmen mencetak
+          generasi berprestasi dan berakhlak mulia.
+        </p>
+      </section>
+      <section>
+        <h3>Informasi Siswa</h3>
+        <p>Data siswa akan ditampilkan pada bagian ini</p>
+      </section>
+      <div class="container">
+        <div class="box">
+          <h4>Andi</h4>
+          <small>Kelas X</small>
+          <div>
+            <button>Detail</button>
+          </div>
+        </div>
+        <div class="box">
+          <h4>Budi</h4>
+          <small>Kelas XI</small>
+          <div>
+            <button>Detail</button>
+          </div>
+        </div>
+        <div class="box">
+          <h4>Siti</h4>
+          <small>Kelas XII</small>
+          <div>
+            <button>Detail</button>
+          </div>
+        </div>
+      </div>
+      <section>
+        <h3>Kontak Sekolah</h3>
+        <p>Email : info@sekolah.sch.id</p>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy;2026 Website Profil Sekolah</p>
+      <p>Putri Permata Sari</p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To Do List</title>
+  </head>
+  <body>
+    <h1>To Do List</h1>
+    <input type="text" name="" id="task" placeholder="Masukkan Tugas" />
+    <button id="btn">Tambah</button>
+    <ul id="taskList"></ul>
+
+    <script>
+      const btn = document.querySelector("#btn");
+      const task = document.querySelector("#task");
+      const taskList = document.querySelector("#taskList");
+
+      btn.addEventListener("click", function () {
+        if (task.value.trim() === "") {
+          alert("Tugas Tidak Boleh Kosong");
+          return;
+        }
+        const li = document.createElement("li");
+        li.innerHTML = `
+        <span>${task.value}</span>
+        <button class='done'>Berhasil</button>
+        <button class='delete'>Delete</button>`;
+
+        taskList.appendChild(li);
+        task.value = "";
+      });
+
+      taskList.addEventListener("click", function (e) {
+        console.log(e);
+        if (e.target.classList.contains("done")) {
+          e.target.previousElementSibling.style.textDecoration = "line-through";
+        }
+        if (e.target.classList.contains("delete")) {
+          e.target.parentElement.remove();
+        }
+      });
+    </script>
+  </body>
+</html>

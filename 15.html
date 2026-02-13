@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Object Javascript</title>
+  </head>
+  <body>
+    <h3>Object</h3>
+    <script>
+      const siswa = {
+        nama: "Putri",
+        umur: 23,
+        jurusan: "web",
+      };
+      siswa.alamat = "Cempaka Putih";
+      delete siswa.alamat;
+      siswa.gender = "Perempuan";
+      console.log(siswa);
+      console.log(siswa.nama);
+
+      for (let key in siswa) {
+        console.log(`${key}: ${siswa[key]}`);
+      }
+
+      Object.keys(siswa).forEach((key) => {
+        console.log(`${key} : ${siswa[key]}`);
+      });
+
+      const peserta = [
+        {
+          nama: "winda",
+          umur: 22,
+          jurusan: "sistem informasi",
+          gender: "Perempuan",
+        },
+        {
+          nama: "putri",
+          umur: 22,
+          jurusan: "sistem informasi",
+          gender: "Perempuan",
+        },
+        {
+          nama: "rere",
+          umur: 23,
+          jurusan: "Pendidikan Agama Islam",
+          gender: "Perempuan",
+        },
+      ];
+
+      peserta.push({
+        nama: "Ozi",
+        umur: 23,
+        jurusan: "teknik informatika",
+        gender: "laki-laki",
+      });
+      // splice()
+      // findIndex()
+      const remove = peserta.splice(3, 1);
+      const index = peserta.findIndex((item) => item.nama === "winda");
+      peserta.push({
+        nama: "Ozi",
+        umur: 23,
+        jurusan: "teknik informatika",
+        gender: "laki-laki",
+      });
+      if (index !== -1) {
+        peserta.splice(index, 1);
+      }
+      console.log(peserta[0].nama);
+      const pesertaBaru = peserta.filter((item) => item.nama !== "Ozi");
+      console.log(pesertaBaru);
+      console.log(peserta);
+    </script>
+  </body>
+</html>
